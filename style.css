@@ -1,0 +1,115 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #eee;
+}
+
+/* Soat */
+.clock {
+  width: 300px;
+  height: 300px;
+  border: 8px solid #333;
+  border-radius: 50%;
+  position: relative;
+  background: white;
+}
+
+/* Raqamlar */
+.number {
+  position: absolute;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.n12 {
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.n6 {
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.n3 {
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+.n9 {
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+/* Strelkalar */
+.hand {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform-origin: 0% 50%;
+  transform: rotate(90deg);
+}
+
+.hour {
+  width: 30%;
+  height: 6px;
+  background: black;
+  animation: hourMove 43200s linear infinite;
+}
+
+.minute {
+  width: 40%;
+  height: 4px;
+  background: black;
+  animation: minuteMove 3600s linear infinite;
+}
+
+.second {
+  width: 45%;
+  height: 2px;
+  background: red;
+  animation: secondMove 60s linear infinite;
+}
+
+/* Markaz */
+.center {
+  width: 12px;
+  height: 12px;
+  background: red;
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* Animatsiyalar */
+@keyframes secondMove {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes minuteMove {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes hourMove {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
